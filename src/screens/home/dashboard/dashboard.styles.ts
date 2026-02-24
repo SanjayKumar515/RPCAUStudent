@@ -1,0 +1,196 @@
+import { StyleSheet } from 'react-native';
+import {
+  heightPercentageToDP as hp,
+  widthPercentageToDP as wp,
+} from 'react-native-responsive-screen';
+import { Colors, Fonts } from '../../../constant';
+
+const styles = StyleSheet.create({
+  mainContainer: {
+    flex: 1,
+    alignSelf: 'center',
+    alignItems: 'center',
+  },
+  dashboardBack: {
+    height: hp(12),
+    width: wp(100),
+    borderBottomRightRadius: wp(5),
+    borderBottomLeftRadius: wp(5),
+    alignSelf: 'center',
+  },
+  headerContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    alignSelf: 'center',
+    width: wp(90),
+    top: hp(2.5),
+    position: 'absolute',
+  },
+  headertext: {
+    fontSize: 14,
+    fontFamily: Fonts.SemiBold,
+    color: Colors.PRIMARY[300],
+    textAlign: 'center',
+  },
+  headerName: {
+    fontSize: 16,
+    fontFamily: Fonts.Bold,
+    marginTop: hp(0.25),
+    color: '#8ce8f6',
+    textTransform: 'capitalize',
+  },
+  logOutBtn: {
+    height: hp(4),
+    width: wp(9),
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderRadius: 5,
+    borderWidth: 1,
+    borderColor: Colors.PRIMARY[300],
+    backgroundColor: Colors.PRIMARY[300] + '20',
+  },
+  logOutImage: {
+    height: hp(2),
+    width: wp(5),
+    resizeMode: 'contain',
+    tintColor: Colors.PRIMARY[300],
+  },
+
+  carouselItem: {
+    backgroundColor: '#fff',
+    borderRadius: 15,
+    overflow: 'hidden',
+    elevation: 5,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.25,
+    shadowRadius: 3.84,
+    width: '100%',
+    height: '100%',
+  },
+  carouselImage: {
+    width: wp(95),
+    height: hp(28),
+  },
+  carouselOverlay: {
+    position: 'absolute',
+    bottom: 0,
+    left: 0,
+    right: 0,
+    backgroundColor: 'rgba(0,0,0,0.4)',
+    // padding: hp(2),
+    borderBottomLeftRadius: 15,
+    borderBottomRightRadius: 15,
+  },
+  carouselTitle: {
+    color: '#fff',
+    fontSize: 18,
+    fontFamily: Fonts.SemiBold,
+    textAlign: 'center',
+  },
+  bannerContainer: {
+    marginVertical: hp(1),
+    alignItems: 'center',
+  },
+  paginationContainer: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    // marginTop: hp(1),
+  },
+  paginationDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: Colors.PRIMARY[100],
+    marginHorizontal: 4,
+  },
+  paginationDotActive: {
+    width: 16,
+    backgroundColor: Colors.SECONDARY[100] + '50',
+  },
+
+  sectionTitle: {
+    fontSize: 15,
+    fontFamily: Fonts.Bold,
+    color: Colors.PRIMARY[400],
+    marginBottom: hp(2),
+  },
+  sectionTitleContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    width: wp(87),
+    alignSelf: 'center',
+  },
+  seeAllText: {
+    fontSize: 14,
+    fontFamily: Fonts.SemiBold,
+    color: Colors.PRIMARY[400],
+    textDecorationLine: 'underline',
+  },
+  quickLink: {
+    width: wp(20),
+    height: hp(10),
+    margin: wp(2),
+    justifyContent: 'center',
+    alignItems: 'center',
+    elevation: 4,
+  },
+  quickLinkIconContainer: {
+    backgroundColor: Colors.PRIMARY[100],
+    borderRadius: 5,
+    width: wp(13),
+    justifyContent: 'center',
+    alignItems: 'center',
+    height: hp(6),
+    elevation: 3,
+  },
+  imageIcon: {
+    height: hp(3),
+    width: wp(8),
+    resizeMode: 'contain',
+    elevation: 4,
+  },
+  quickLinkTitle: {
+    fontSize: 11,
+    fontFamily: Fonts.Bold,
+    color: Colors.PRIMARY[400],
+    textAlign: 'center',
+  },
+  sidePanelItemContainer: {
+    height: hp(9),
+    width: wp(50),
+    backgroundColor: Colors.PRIMARY[100],
+    borderRadius: wp(3),
+    marginLeft: wp(4),
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  sidePanelImage: {
+    height: hp(9),
+    width: wp(24),
+    borderRadius: 7,
+    resizeMode: 'cover',
+    overflow: 'hidden',
+  },
+  sidePanelText: {
+    fontSize: 12,
+    fontFamily: Fonts.SemiBold,
+    color: Colors.PRIMARY[300],
+    marginLeft: wp(2),
+    letterSpacing: 1,
+  },
+
+  scrollButtonLottie: {
+    position: 'absolute',
+    right: 0,
+    top: '20%',
+    transform: [{ translateY: -18 }],
+    paddingVertical: 8,
+    paddingHorizontal: 4,
+  },
+});
+
+export default styles;
